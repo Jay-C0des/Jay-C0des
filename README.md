@@ -34,7 +34,7 @@ My journey with programming began out of curiosity, long before I knew what soft
 
 Before programming entered the picture, I spent time learning Abacus.
 
-I participated in national and state-level competitions, earning five trophies, including second place at the state level and fourth and fifth overall rankings.
+I participated in national and state-level competitions, earning six trophies, including second place at the state level and several fourth and fifth overall rankings.
 
 An early introduction to numbers, patterns and problem-solving.
 
