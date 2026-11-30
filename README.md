@@ -20,7 +20,7 @@
 
 ## 🧑‍💻 PLAYER PROFILE
 
-Hey! I'm a Computer Engineering student exploring the world of **Artificial Intelligence and Machine Learning**.
+Yo! I'm a Computer Engineering student exploring **Artificial Intelligence and Machine Learning**.
 
 My journey with programming began out of curiosity, long before I knew what software engineering actually meant. Today, I'm experimenting with Python, AI libraries and intelligent applications while learning how the underlying technology works.
 
@@ -30,15 +30,14 @@ My journey with programming began out of curiosity, long before I knew what soft
 
 ## 📖 MY STORY — THE JOURNEY SO FAR
 
-### 🧮 Chapter 01: Before the Computer
-
+### 🧮 Chapter 01: A Beautiful Mind
 Before programming entered the picture, I spent time learning Abacus.
 
 I participated in national and state-level competitions, earning six trophies, including second place at the state level and several fourth and fifth overall rankings.
 
 An early introduction to numbers, patterns and problem-solving.
 
-### 💻 Chapter 02: The Lockdown Developer (2020–2021)
+### 💻 Chapter 02: Ready Player One (2020–2021)
 
 Funny enough, I used to hate computers as a kid.
 
@@ -60,7 +59,7 @@ Somewhere along the way, I discovered GitHub and created my account in 2021.
 
 And just like that, I was hooked.
 
-### 📚 Chapter 03: The Academic Detour (2022–2026)
+### 📚 Chapter 03: Interstellar (2022–2026)
 
 Then came the academic priorities: school, boards, JEE and everything that came with them.
 
@@ -68,8 +67,7 @@ My coding activity became largely dormant for a few years.
 
 No major projects. No regular commits. Just a different chapter of life.
 
-### 🚀 Chapter 04: The Return
-
+### 🚀 Chapter 04: The Dark Knight Rises (2026-)
 Fast-forward to 2026.
 
 I'm now pursuing Computer Engineering, revisiting programming and exploring a field that particularly interests me: **Artificial Intelligence and Machine Learning**.
